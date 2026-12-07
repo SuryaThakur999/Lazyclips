@@ -4,16 +4,16 @@ Requires `ffmpeg` (with `drawtext`, libx264), `ffprobe`, `python3` 3.8+, and opt
 
 ## Claude Code (skills folder)
 ```
-git clone https://github.com/SuryaThakur999/how-to-get-rich-skills.git ~/.claude/skills/gta-shorts-pipeline
+git clone https://github.com/SuryaThakur999/lazyclips.git ~/.claude/skills/lazyclips
 ```
-The root `SKILL.md` loads as the skill `gta-shorts-pipeline` and points to the stage skills under `skills/`. To register each stage skill on its own:
+The root `SKILL.md` loads as the skill `lazyclips` and points to the stage skills under `skills/`. To register each stage skill on its own:
 ```
-~/.claude/skills/gta-shorts-pipeline/install.sh
+~/.claude/skills/lazyclips/install.sh
 ```
 (symlinks `skills/*` into `~/.claude/skills/`; set `SKILLS_DIR` to install elsewhere.)
 
 ## Any other agent that loads SKILL.md files
-Point it at the repo folder (or copy the folder into its skills directory) and tell it: "Use the gta-shorts-pipeline skill." The scripts are plain bash and python, so any agent with a shell can call them, and so can you.
+Point it at the repo folder (or copy the folder into its skills directory) and tell it: "Use the lazyclips skill." The scripts are plain bash and python, so any agent with a shell can call them, and so can you.
 
 ## No agent at all
 Run the scripts by hand. See the table in `SKILL.md` and `tests/run_tests.sh` for a working end-to-end example on generated video.

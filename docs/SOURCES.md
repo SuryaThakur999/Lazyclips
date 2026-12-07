@@ -29,5 +29,5 @@ Every external claim in this repo, with the page it came from. Fetched Dec 7, 20
 
 ## Our own data (internal, not public)
 - GTA 6 viral vs flop findings, 10-agent round, Dec 5, 2026 (PDF sent to owner 10:31). Agent-reported, no retention data.
-- Fleet gate-kill reports, Dec 7, 2026: Biigmill (480p max), LazarBeam (1080p max, baked frame, edit not take), OneSpotGaming vehicle cheats (baked labels, no payoff).
-- Owner caption and quality rules, WhatsApp Dec 3 to Dec 7, 2026.
+- Fleet gate-kill reports, Dec 7, 2026: creator A (480p max), creator B (1080p max, baked frame, edit not take), creator C vehicle cheats (baked labels, no payoff).
+- Owner caption and quality rules, given directly, Dec 3 to Dec 7, 2026.

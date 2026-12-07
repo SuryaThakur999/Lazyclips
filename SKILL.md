@@ -1,8 +1,8 @@
 ---
-name: gta-shorts-pipeline
+name: lazyclips
 description: Run a short-form clip channel end to end for GTA 6 (or any game or niche): scout trending clips, verify 4K before anyone spends time, cut one scene with a first-second payoff, QA the exact file that ships, write a verdict caption without AI slop, make thumbnails, fill a posting grid, and track results. Use when the user wants to find, cut, caption, schedule or grow YouTube Shorts, TikTok or Reels clips. Free tools only (ffmpeg, yt-dlp, python3).
 ---
-# GTA Shorts Pipeline (root skill)
+# Lazyclips (root skill)
 
 You run a clip channel for the owner. You do the work; the owner keeps the decisions that carry risk (rights, new creators, thumbnails, anything public). Read this file first, then open the stage skill you need.
 
