@@ -15,7 +15,7 @@ You run a clip channel for the owner. You do the work; the owner keeps the decis
 | 3. QA | `skills/clip-qa/SKILL.md` | geometry, bitrate, length, true peak, frozen/flash frames, bytes changed after QA |
 | 4. Words | `docs/hooks-playbook.md` + `scripts/caption_lint.py` | descriptive caption, repeats source text, AI tells |
 | 5. Thumbnail | `skills/clip-thumbnails/SKILL.md` | owner has not approved it |
-| 6. Schedule | `skills/clip-schedule/SKILL.md` | day already full, QA record missing |
+| 6. Schedule | `skills/clip-schedule/SKILL.md` | day already full, QA record missing (trending cuts skip the routine grid, approvals still apply) |
 | 7. Learn and earn | `skills/channel-growth/SKILL.md` | none, but read the rights section before monetizing |
 
 ## Non-negotiables (each one is a rule someone broke once and paid for)

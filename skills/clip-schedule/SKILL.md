@@ -11,7 +11,10 @@ Paths like `scripts/x.sh` are relative to the repo root (the folder that holds t
 - Fill a day only while it has fewer than 5 posts (`--per-day`), then move to the next day. `[Taste]`
 - Never move, replace or delete an existing slot. A swap needs the owner's explicit word "swap". New clips take free slots. `[Taste]`
 - Default grid: 13:00, 16:00, 18:30, 20:30, 22:00 local. This is a starting grid, not a proven best time: in our scraped data (small, TikTok and Instagram only) the top decile clustered around 13:00 and Reels around 20:00 to 22:00 CET `[Fleet]`, and nothing proved a best hour. Post on the grid, then read your own analytics after 48 to 72 hours.
-- Trend-sourced clips post the same day (trends lose value with delay); evergreen clips can wait. `[Taste]`
+- **Trending rule (standing, from the owner).** If a cut rides a source or theme that is trending right now, schedule it at the earliest time the platform accepts, ignoring the routine slot calendar, so it catches the engagement wave. Non-trending cuts keep the routine grid. `[Taste]`
+  - The approval gates still apply: owner clip approval and thumbnail approval come first. The rule changes timing, not approval.
+  - It does not move or replace anything already scheduled. The trending cut takes a free time; displacing a slot still needs the owner's word "swap".
+  - Record in `ledger.csv` why it counted as trending (what was rising and where you saw it), so the call can be checked against results later. No data in this repo shows that posting earlier raises reach; it is a bet on timeliness.
 - Report the real number placed. If the grid cannot hold N clips, say so. The owner's target was 5 a day for a month ahead; the fleet reached about 1 to 2 usable cuts a day because footage, not scheduling, was the bottleneck. Do not pad to hit 5. `[Fleet]`
 
 ## Upload
